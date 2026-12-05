@@ -6,26 +6,32 @@ To download the mods, go to the GitHub folders' ZIP files, then click "Download 
 
 So that I don't keep forgetting about the ideas.
 
-| Idea | Status
+| Idea | Difficulty | Status
+| - | - | -
+| Publish the Pestilence Plague fix mod. | 1 | Would be ready to publish to MTS on 2 hours' notice, but how on earth am I supposed to get a good thumbnail for it?
+| Create a house(row?) consisting of Instagram reels' open-plan shetters | 1 |
+| Reconstruct the Tomodachi Life 3DS married-couples stock house | 1 | Just get the needed screenshots, and then it's party time.
+| Add additional stadium match days. | 2 | Has proven miserably difficult to get working for Sims that are in the Athletic career, and not just for spectators.
+| Make later EPs' occults able to use Weather Stone; e.g. flower rain for PlantSims. | 2 | I could not for the life of me figure out how to change the Weather Stone occult support settings.
+| More compact version of Varg's Tavern, 22x29sq | 2 | Involved EPs: Base, LN, SN
+| "Unavailable Objects Made Available" supermarket/pharmacy supplement | 2 | Should include: G potions, fairy dust, a lot more.
+| Add more objects to the ITF shopping pedestals | 2 | Early tests of it had the game softlock when changing from Build Mode to Edit Town. Objects that were/are considered:<br>• (WA) Mirror to the Undersea World ⁽ᶠᵒᵘⁿᵗᵃⁱⁿ⁾ ⌘ sculptureFloorEgyptPond2x2 — Floor2x2<br>• (G) Slim Digital Stereo by McKible Technologies ⌘ stereoSurfaceGenSmooth(?) — Table2x2 (+ Floor2x2?)<br>• (G) Air-o-Matic Hot Beverage Machine ⌘ ________ — Table1x1<br>• (ST) AmpliFLY DJ Booth ⌘ DJTurntableUltra — Floor2x2<br>• (ST) SimTech Column ⁽ᵖʳᵒᵖ⁾<br>• (S) Leafy Shade ⌘ ________ — Floor4x4<br>• (DHTS) Everything in Place Plant Boxes<br>• (OLS) Cosy Terrarium<br>• (TLS) Poetic License Bookshelf<br>• (DHTS) Outside the Box Dresser<br>• (ST) BassBoom Jukebox of the Future<br>• (TLS) Star Bryte ⁽ˡᵃᵐᵖ⁾
+| Inflate Buy Mode prices to simulate an economic recession | 2 | A whole lot of objects would need to be changed.
+| Reconstruct the Seinfeld apartment. | 2 | None of the Late Night skyscraper shells befitted the idea, so a regular 6-floor building would be needed instead.
+| Remove the Orthodox roof cross from one of the base game paintings. | 3 | Can't find its IMAG/_IMG file(s).
+| Change the texture of the American football into a rugby ball | 3 |
+| Pinky recreation in Sims 3 SN | 3 | Last (and only) time I tried submitting a CAS Sim to MTS, it didn't go very well.
+| Make the SN freezing spell far more impacting on a Sim's temperature. | 3 | Had some problems figuring out which value(s) to change.
+| Reconstruct the Isadora Moon house. | ⏰ (2) | Delayed to Q2 2027, in possible expectation of `https://www•ark•no/produkt/hjemme-hos-familien-maneblomst-9788241937132`
+| Create an enterable version of the IP singular resort rabbit hole. | ❌ | A glitch with the IP windsurf boards causes them to fall down from the wall after going to Edit Town.
+
+Merge into one mod:
+
+| Idea | Things to change
 | - | -
-| Remove the Orthodox roof cross from one of the base game paintings. | Can't find its IMAG/_IMG file(s).
 | Make afterschool activities increase more skills from later EPs. | •Art: Street Art<br>•Debate: Social Networking, Consignmentʰ<br>•Drama: Dancing, Club Dancingʰ, Karaokeʰ<br>•Music: Laser Rhythm-a-Con, Violin, Air Guitarʰ, DJ Turntableʰ<br>•Newspaper: Advanced Technology<br>•Shop: Inventing, Bot Building, Science, Artisan<br>•Sports: Martial Arts, Scuba Diving, Divingʰ, Trampolineʰ, Skatingʰ, Snowboardingʰ, Ping Pongʰ, Waterskiingʰ, Windsurfingʰ<br>•(Unknown, if any): Alchemy, Cooking, Fishing, Gardening, Mixology, Nectar Making, Riding
-| Reconstruct the Seinfeld apartment. | None of the Late Night skyscraper shells befitted the idea, so a regular 6-floor building would be needed instead.
-| Reconstruct the Isadora Moon house. | 
-| Add additional stadium match days. | Has proven miserably difficult to get working for Sims that are in the Athletic career, and not just for spectators.
-| Publish the Pestilence Plague fix mod. | Would be ready to publish to MTS on 2 hours' notice, but how on earth am I supposed to get a good thumbnail for it?
-| Make the SN freezing spell far more impacting on a Sim's temperature. | Had some problems figuring out which value(s) to change.
-| Make later EPs' occults able to use Weather Stone; e.g. flower rain for PlantSims. | I could not for the life of me figure out how to change the Weather Stone occult support settings.
-| Create an enterable version of the IP singular resort rabbit hole. | ❌ A glitch with the IP windsurf boards causes them to fall down from the wall after going to Edit Town.
-| More compact version of Varg's Tavern, 22x29sq | Involved EPs: Base, LN, SN
-| Pinky recreation in Sims 3 SN | Last (and only) time I tried submitting a CAS Sim to MTS, it didn't go very well.
-| Add more associated careers to the UL majors | •Technology: Bot Arena<br>•Science and Medicine: Astronomy<br>•(No spare careers are available for the other 4 majors)
-| "Unavailable Objects Made Available" supermarket/pharmacy supplement | Should include: G potions, fairy dust, a lot more.
-| Add more objects to the ITF shopping pedestals | Early tests of it had the game softlock when changing from Build Mode to Edit Town. Objects that were/are considered:<br>• (WA) Mirror to the Undersea World ⁽ᶠᵒᵘⁿᵗᵃⁱⁿ⁾ ⌘ sculptureFloorEgyptPond2x2 — Floor2x2<br>• (G) Slim Digital Stereo by McKible Technologies ⌘ stereoSurfaceGenSmooth(?) — Table2x2 (+ Floor2x2?)<br>• (G) Air-o-Matic Hot Beverage Machine ⌘ ________ — Table1x1<br>• (ST) AmpliFLY DJ Booth ⌘ DJTurntableUltra — Floor2x2<br>• (ST) SimTech Column ⁽ᵖʳᵒᵖ⁾<br>• (S) Leafy Shade ⌘ ________ — Floor4x4<br>• (DHTS) Everything in Place Plant Boxes<br>• (OLS) Cosy Terrarium<br>• (TLS) Poetic License Bookshelf<br>• (DHTS) Outside the Box Dresser<br>• (ST) BassBoom Jukebox of the Future<br>• (TLS) Star Bryte ⁽ˡᵃᵐᵖ⁾
-| Create a house(row?) consisting of Instagram reels' open-plan shetters |
-| Inflate Buy Mode prices to simulate an economic recession | A whole lot of objects would need to be changed.
 | Make more skills related to UL majors | 
-| Change the texture of the American football into a rugby ball |
+| Add more associated careers to the UL majors | •Technology: Bot Arena<br>•Science and Medicine: Astronomy<br>•(No spare careers are available for the other 4 majors)
 
 ## Mods that are planned to receive updates
 
