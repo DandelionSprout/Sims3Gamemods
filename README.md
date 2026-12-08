@@ -21,7 +21,7 @@ So that I don't keep forgetting about the ideas.
 | Change the texture of the American football into a rugby ball | 3 |
 | Pinky recreation in Sims 3 SN | 3 | Last (and only) time I tried submitting a CAS Sim to MTS, it didn't go very well.
 | Make the SN freezing spell far more impacting on a Sim's temperature. | 3 | Had some problems figuring out which value(s) to change.
-| Publish the Pestilence Plague fix mod. | '''✓''' | Turned out it could be done through NRaas Master Controller; see https://sims.fandom.com/wiki/Game_guide:How_to_cure_Pestilence_Plague_mass_epidemics
+| Publish the Pestilence Plague fix mod. | **✓** | Turned out it could be done through NRaas Master Controller; see https://sims.fandom.com/wiki/Game_guide:How_to_cure_Pestilence_Plague_mass_epidemics
 | Reconstruct the Isadora Moon house. | ⏰ (2) | Delayed to Q2 2027, in possible expectation of `https://www•ark•no/produkt/hjemme-hos-familien-maneblomst-9788241937132`
 | Create an enterable version of the IP singular resort rabbit hole. | ❌ | A glitch with the IP windsurf boards causes them to fall down from the wall after going to Edit Town.
 
