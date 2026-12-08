@@ -10,6 +10,7 @@ So that I don't keep forgetting about the ideas.
 | - | - | -
 | Create a house(row?) consisting of Instagram reels' open-plan shetters | 1 |
 | Reconstruct the Tomodachi Life 3DS married-couples stock house | 1 | Just get the needed screenshots, and then it's party time.
+| Anti-'Autumn leaves on the ground' | 1 | Far enough in the works that it has almost gone gold and should be ready to go for upload in mid-Dec 2026.
 | Add additional stadium match days. | 2 | Has proven miserably difficult to get working for Sims that are in the Athletic career, and not just for spectators.
 | Make later EPs' occults able to use Weather Stone; e.g. flower rain for PlantSims. | 2 | I could not for the life of me figure out how to change the Weather Stone occult support settings.
 | More compact version of Varg's Tavern, 22x29sq | 2 | Involved EPs: Base, LN, SN
