@@ -11,7 +11,6 @@ So that I don't keep forgetting about the ideas.
 | Create a house(row?) consisting of Instagram reels' open-plan shetters | 1 |
 | Add additional stadium match days. | 2 | Has proven miserably difficult to get working for Sims that are in the Athletic career, and not just for spectators.
 | Make later EPs' occults able to use Weather Stone; e.g. flower rain for PlantSims. | 2 | I could not for the life of me figure out how to change the Weather Stone occult support settings.
-| More compact version of Varg's Tavern, 22x29sq | 2 | Involved EPs: Base, LN, SN
 | "Unavailable Objects Made Available" supermarket/pharmacy supplement | 2 | Should include: G potions, fairy dust, a lot more.
 | Add more objects to the ITF shopping pedestals | 1 | Early tests of it had the game softlock when changing from Build Mode to Edit Town; later tests have gone much better. Objects that were/are considered:<br>• (WA) Mirror to the Undersea World ⁽ᶠᵒᵘⁿᵗᵃⁱⁿ⁾ ⌘ sculptureFloorEgyptPond2x2 — Floor2x2<br>• (G) Slim Digital Stereo by McKible Technologies ⌘ stereoSurfaceGenSmooth(?) — Table2x2 (+ Floor2x2?)<br>• (G) Air-o-Matic Hot Beverage Machine ⌘ ________ — Table1x1<br>• (ST) AmpliFLY DJ Booth ⌘ DJTurntableUltra — Floor2x2<br>• (ST) SimTech Column ⁽ᵖʳᵒᵖ⁾<br>• (S) Leafy Shade ⌘ ________ — Floor4x4<br>• (DHTS) Everything in Place Plant Boxes<br>• (OLS) Cosy Terrarium<br>• (TLS) Poetic License Bookshelf<br>• (DHTS) Outside the Box Dresser<br>• (ST) BassBoom Jukebox of the Future<br>• (TLS) Star Bryte ⁽ˡᵃᵐᵖ⁾
 | Inflate Buy Mode prices to simulate an economic recession | 2 | A whole lot of objects would need to be changed.
@@ -20,6 +19,7 @@ So that I don't keep forgetting about the ideas.
 | Change the texture of the American football into a rugby ball | 3 |
 | Pinky recreation in Sims 3 SN | 3 | Last (and only) time I tried submitting a CAS Sim to MTS, it didn't go very well.
 | Make the SN freezing spell far more impacting on a Sim's temperature. | 3 | Had some problems figuring out which value(s) to change.
+| More compact version of Varg's Tavern, 22x29sq | 3 | I'm getting cold feet as to whether it's possible to replicate all its custom designs or not.
 | Publish the Pestilence Plague fix mod. | **✓** | Turned out it could be done through NRaas Master Controller; see https://sims.fandom.com/wiki/Game_guide:How_to_cure_Pestilence_Plague_mass_epidemics
 | Anti-'Autumn leaves on the ground' | **✓** |
 | Reconstruct the Isadora Moon house. | ⏰ (2) | Delayed to Q2 2027, in possible expectation of `https://www•ark•no/produkt/hjemme-hos-familien-maneblomst-9788241937132`
