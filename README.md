@@ -9,7 +9,6 @@ So that I don't keep forgetting about the ideas.
 | Idea | Difficulty | Status
 | - | - | -
 | Create a house(row?) consisting of Instagram reels' open-plan shetters | 1 |
-| Reconstruct the Tomodachi Life 3DS married-couples stock house | 1 | Just get the needed screenshots, and then it's ready to be built. My gut feeling says 15x20sq.
 | Add additional stadium match days. | 2 | Has proven miserably difficult to get working for Sims that are in the Athletic career, and not just for spectators.
 | Make later EPs' occults able to use Weather Stone; e.g. flower rain for PlantSims. | 2 | I could not for the life of me figure out how to change the Weather Stone occult support settings.
 | More compact version of Varg's Tavern, 22x29sq | 2 | Involved EPs: Base, LN, SN
@@ -25,6 +24,7 @@ So that I don't keep forgetting about the ideas.
 | Anti-'Autumn leaves on the ground' | **✓** |
 | Reconstruct the Isadora Moon house. | ⏰ (2) | Delayed to Q2 2027, in possible expectation of `https://www•ark•no/produkt/hjemme-hos-familien-maneblomst-9788241937132`
 | Create an enterable version of the IP singular resort rabbit hole. | ❌ | A glitch with the IP windsurf boards causes them to fall down from the wall after going to Edit Town.
+| Reconstruct the Tomodachi Life 3DS married-couples stock house | ❌ | Can't find any downwards water pipes for the outdoor area. Surely I can't have just hallucinated that such a pipe existed.
 
 Merge into one mod:
 
